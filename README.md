@@ -37,4 +37,19 @@
 - [Question answering over linked data with GPT-3](https://doi.org/10.4230/OASIcs.SLATE.2023.1)
 - [The Joint Role of Batch Size and Query Strategy in Active Learning-Based Prediction – A Case Study in the Heart Attack Domain](https://doi.org/10.1007/978-3-031-16474-3_38)
 
-
+## VScode Extensions
+- Prettier
+- ESLint
+- GitLens
+- Thunder Client
+- Auto Rename Tag
+- Live Server
+- Path Intellisense
+- Code Spell Checker
+- Indent Rainbow
+- docker
+- SQLTools
+- Better Comments
+- Jupyter
+- vcode-icons
+- Quokka.js
