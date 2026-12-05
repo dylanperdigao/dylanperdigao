@@ -26,6 +26,10 @@
 </a>
 
 ## Latest papers
+- [Ablation-Driven Optimization of Spiking Neural Networks for Bank Account Fraud Detection](https://doi.org/10.1007/978-3-032-45367-9_29)
+- [SpikingGW: Targeting the Consciousness of Spiking Networks with Global Workspace](https://doi.org/10.1007/978-3-032-43217-9_4)
+- [Rethinking the Energy Efficiency of Spiking Neural Networks on Neuromorphic Hardware](https://www.researchgate.net/profile/Dylan-Perdigao/publication/417272970_Rethinking_the_Energy_Efficiency_of_Spiking_Neural_Networks_on_Neuromorphic_Hardware/links/6ae663434f874d570849e85c/Rethinking-the-Energy-Efficiency-of-Spiking-Neural-Networks-on-Neuromorphic-Hardware.pdf)
+- [Post-Training Threshold-Scaling for Efficient SNN Classification on Neuromorphic Hardware](https://doi.org/10.1109/ICIST71072.2026.11727701)
 - [CalibraSNN: Fair and Calibrated Convolutional Spiking Neural Network for High-Stakes Industry Applications](https://doi.org/10.1109/ACCESS.2025.3641389)
 - [Spiking Alternatives for the Leaky Integrate-and-Fire Neuron: Applications in Cybersecurity and Financial Threats](https://doi.org/10.1007/978-3-031-99565-1_31)
 - [Exploring neural joint activity in spiking neural networks for fraud detection](https://doi.org/10.1007/978-3-031-76604-6_4)
